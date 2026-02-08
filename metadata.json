@@ -1,0 +1,7 @@
+{
+  "name": "AlertaVagas Pro",
+  "description": "Plataforma especializada em alertas de vagas e candidaturas para farmacêuticos e profissionais de saúde regulamentados no Brasil, com integração em tempo real com o Telegram.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
